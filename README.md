@@ -17,35 +17,36 @@
 💼 Ex-Backend Developer, Dossiefoyer (Laravel, PostgreSQL) &nbsp;•&nbsp; 🧠 Practicing DSA in Java &nbsp;•&nbsp; 🇯🇵 Learning Japanese
 
 ## ⚡ Tech Stack
-
+ 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,cpp,js,php,html,css,tailwind,react,jquery,laravel,mysql,postgres,mongodb,git,github,vscode,eclipse,linux&perline=10" alt="Skills" />
 </p>
-
+ 
 <p align="center"><sub>Also: Advanced Java • SQL • PL/SQL • REST APIs • Livewire</sub></p>
-
+ 
 ## 🚀 Projects
-
+ 
 <details open>
 <summary><b>🎁 GiftSphere</b> – Employee Gifting & Appreciation Platform</summary>
 <br>
 Role-based platform with product management, employee voting, polls and separate dashboards for HR, employees and organizations.<br>
 <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>REST APIs</code>
 </details>
-
+ 
 <details>
 <summary><b>🏛️ Gram Sevak</b> – Government Information Management System</summary>
 <br>
 Backend-focused platform to manage tenders, daily activity reports and workflows for Gram Sevak and admin roles.<br>
 <code>Laravel</code> <code>Livewire</code> <code>PostgreSQL</code>
 </details>
-
+ 
 <details>
 <summary><b>🍳 Smart Recipe App</b> – Culinary Discovery Application</summary>
 <br>
 Recipe finder with ingredient-based search, cooking steps, serving sizes and nutritional data via a culinary API.<br>
 <code>React</code> <code>Hooks</code> <code>API Integration</code>
 </details>
+ 
 
 ## 📊 Stats
 
