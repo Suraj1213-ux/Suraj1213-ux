@@ -31,7 +31,7 @@
 <br>
 Role-based platform with product management, employee voting, polls and separate dashboards for HR, employees and organizations.<br>
 <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>REST APIs</code>
-</details>
+</details>n
  
 <details>
 <summary><b>🏛️ Gram Sevak</b> – Government Information Management System</summary>
