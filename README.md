@@ -10,7 +10,7 @@
   <a href="https://www.leetcode.com/suraj_sawant"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://www.hackerrank.com/profile/suraj24604"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
 </p>
-
+g
 ## 👨‍💻 About
 
 🎓 B.E. Computer Science, MMIT Pune &nbsp;•&nbsp; 📚 Pursuing C-DAC at IET, Gokhale Nagar
