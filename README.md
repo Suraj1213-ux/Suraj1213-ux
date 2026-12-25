@@ -50,7 +50,7 @@ Recipe finder with ingredient-based search, cooking steps, serving sizes and nut
 
 ## 📊 Stats
 
-<p align="center"><!-- wefiweu-->
+<p align="center"><!-- wefyhiweu-->
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Suraj1213-ux&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="150" src="https://streak-stats.demolab.com?user=Suraj1213-ux&theme=tokyonight&hide_border=true" />
 </p>
