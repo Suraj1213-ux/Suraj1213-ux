@@ -10,62 +10,47 @@
   <a href="https://www.leetcode.com/suraj_sawant"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://www.hackerrank.com/profile/suraj24604"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" /></a>
 </p>
-
+g
 ## 👨‍💻 About
 
 🎓 B.E. Computer Science, MMIT Pune &nbsp;•&nbsp; 📚 Pursuing C-DAC at IET, Gokhale Nagar
 💼 Ex-Backend Developer, Dossiefoyer (Laravel, PostgreSQL) &nbsp;•&nbsp; 🧠 Practicing DSA in Java &nbsp;•&nbsp; 🇯🇵 Learning Japanese
 
 ## ⚡ Tech Stack
-
-<p align="center"><b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=java,cs,cpp,js,php" alt="Languages" />
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,cpp,js,php,html,css,tailwind,react,jquery,laravel,mysql,postgres,mongodb,git,github,vscode,eclipse,linux&perline=10" alt="Skills" />
 </p>
-
-<p align="center"><b>Backend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=spring,dotnet,laravel" alt="Backend" />
-</p>
-
-<p align="center"><b>Frontend</b><br><br>
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,jquery" alt="Frontend" />
-</p>
-
-<p align="center"><b>Databases</b><br><br>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="Databases" />
-</p>
-
-<p align="center"><b>Tools</b><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,linux" alt="Tools" />
-</p>
-
+ 
 <p align="center"><sub>Also: Advanced Java • SQL • PL/SQL • REST APIs • Livewire</sub></p>
-
+ 
 ## 🚀 Projects
-
+ 
 <details open>
 <summary><b>🎁 GiftSphere</b> – Employee Gifting & Appreciation Platform</summary>
 <br>
-A role-based platform that helps organizations manage employee gifting and appreciation. It includes product management, employee voting and polls, with separate dashboards for HR, employees and organizations.<br><br>
+Role-based platform with product management, employee voting, polls and separate dashboards for HR, employees and organizations.<br>
 <code>Spring Boot</code> <code>React</code> <code>MySQL</code> <code>REST APIs</code>
-</details>
-
-<details open>
+</details>n
+ 
+<details>
 <summary><b>🏛️ Gram Sevak</b> – Government Information Management System</summary>
 <br>
-A backend-focused system that brings Gram Sevak office work into one place. It manages tenders, daily activity reports and approval workflows, with separate access for Gram Sevak and admin roles.<br><br>
+Backend-focused platform to manage tenders, daily activity reports and workflows for Gram Sevak and admin roles.<br>
 <code>Laravel</code> <code>Livewire</code> <code>PostgreSQL</code>
 </details>
-
-<details open>
+ 
+<details>
 <summary><b>🍳 Smart Recipe App</b> – Culinary Discovery Application</summary>
 <br>
-A recipe finder that lets users search by the ingredients they have. It shows cooking steps, serving sizes and nutritional data fetched from a culinary API.<br><br>
+Recipe finder with ingredient-based search, cooking steps, serving sizes and nutritional data via a culinary API.<br>
 <code>React</code> <code>Hooks</code> <code>API Integration</code>
 </details>
+ 
 
 ## 📊 Stats
 
-<p align="center">
+<p align="center"><!-- wefyhuhkgykyiweu-->
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Suraj1213-ux&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="150" src="https://streak-stats.demolab.com?user=Suraj1213-ux&theme=tokyonight&hide_border=true" />
 </p>
